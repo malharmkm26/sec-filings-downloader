@@ -1,0 +1,17 @@
+# Downloaded filings
+Downloads_*/
+competitors_*/
+
+# Environment / secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
